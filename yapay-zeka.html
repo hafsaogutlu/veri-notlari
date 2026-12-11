@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yapay Zeka &amp; Makine Öğrenmesi — VeriNotları</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="logo">Veri<span>Notları</span></a>
+    <nav class="menu">
+      <a href="index.html">Giriş</a>
+      <a href="kavramlar.html">Kavramlar</a>
+      <a href="akis.html">İş Akışı</a>
+      <div class="dropdown">
+        <a href="yapay-zeka.html" class="dropdown-btn active">Yapay Zeka &amp; ML ▾</a>
+        <div class="dropdown-menu">
+          <a href="yapay-zeka.html#diller">Gerekli Programlama Dilleri<span>Python, SQL, R ve C++ rehberi</span></a>
+          <a href="yapay-zeka.html#alanlar">Makine Öğrenmesi Alanları<span>Denetimli, denetimsiz ve derin öğrenme</span></a>
+        </div>
+      </div>
+      <a href="ozet.html">Özet</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="wrap">
+        <span class="pill">Bölüm 03 • Yapay Zeka</span>
+        <h1>Yapay Zeka ve Makine Öğrenmesi</h1>
+        <p>
+          Makine öğrenmesi alanında uzmanlaşmak için öğrenilmesi gereken temel programlama dilleri,
+          kütüphaneler ve çalışma alanları.
+        </p>
+      </div>
+    </section>
+
+    <section id="diller" class="panel">
+      <div class="wrap">
+        <h2>Makine Öğrenmesi İçin Bilinmesi Gereken Diller</h2>
+        <p class="lead">Veri hazırlamadan model eğitimine ve canlı sisteme almaya kadar en yaygın kullanılan diller.</p>
+
+        <div class="grid">
+          <article class="box">
+            <span class="tag">1. Temel Dil</span>
+            <h3>Python</h3>
+            <p>Yapay zeka ve makine öğrenmesinin standart dilidir. Zengin kütüphane ekosistemi sayesinde prototipleme çok hızlıdır.</p>
+            <ul>
+              <li><strong>Veri İşleme:</strong> NumPy, Pandas</li>
+              <li><strong>Klasik ML:</strong> Scikit-learn</li>
+              <li><strong>Derin Öğrenme:</strong> PyTorch, TensorFlow</li>
+            </ul>
+          </article>
+
+          <article class="box">
+            <span class="tag">2. Veri Erişimi</span>
+            <h3>SQL</h3>
+            <p>Gerçek projelerde veriler hazır CSV dosyasında değil veritabanlarında tutulur; veriyi çekmek ve birleştirmek için şarttır.</p>
+            <ul>
+              <li>Büyük tablolarda filtreleme ve gruplama</li>
+              <li>Farklı veri kaynaklarını JOIN ile birleştirme</li>
+              <li>Veri ambarı sorguları yazma</li>
+            </ul>
+          </article>
+
+          <article class="box">
+            <span class="tag">3. İstatistik &amp; Akademi</span>
+            <h3>R Dili</h3>
+            <p>İstatistiksel testler, hipotez analizleri ve bilimsel veri görselleştirmede güçlü araçlar sunar.</p>
+            <ul>
+              <li>İleri düzey istatistiksel modelleme</li>
+              <li>ggplot2 ile detaylı grafik üretimi</li>
+              <li>Biyoinformatik ve akademik araştırmalar</li>
+            </ul>
+          </article>
+
+          <article class="box">
+            <span class="tag">4. Yüksek Performans</span>
+            <h3>C++</h3>
+            <p>Gömülü sistemler, gerçek zamanlı görüntü işleme ve model motorlarının hız optimizasyonunda kullanılır.</p>
+            <ul>
+              <li>Düşük gecikmeli (real-time) çıkarım sistemleri</li>
+              <li>Robotik ve otonom sistem yazılımları</li>
+              <li>Bellek ve donanım seviyesinde hızlandırma</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="alanlar" class="panel alt-panel">
+      <div class="wrap">
+        <h2>Makine Öğrenmesi Çalışma Alanları</h2>
+        <p class="lead">Modelin veriden nasıl öğrendiğine göre ayrılan üç ana yaklaşım.</p>
+
+        <div class="steps">
+          <div class="step">
+            <strong>01</strong>
+            <div>
+              <h3>Denetimli Öğrenme (Supervised Learning)</h3>
+              <p>Etiketli geçmiş verilerden öğrenerek tahmin yapar. Ev fiyatı tahmini (regresyon) ve spam e-posta tespiti (sınıflandırma) bu alana girer.</p>
+            </div>
+          </div>
+          <div class="step">
+            <strong>02</strong>
+            <div>
+              <h3>Denetimsiz Öğrenme (Unsupervised Learning)</h3>
+              <p>Etiketsiz veriler içindeki gizli grupları bulur. Müşteri segmentasyonu ve anomali tespiti en bilinen örnekleridir.</p>
+            </div>
+          </div>
+          <div class="step">
+            <strong>03</strong>
+            <div>
+              <h3>Derin Öğrenme (Deep Learning)</h3>
+              <p>Çok katmanlı yapay sinir ağlarıyla görüntü tanıma, doğal dil işleme (LLM) ve ses tanıma gibi karmaşık problemleri çözer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <span>Veri Analitiği &amp; Yapay Zeka Notları</span>
+      <span>HTML5 • CSS3 • JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>

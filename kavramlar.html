@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temel Kavramlar — VeriNotları</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="logo">Veri<span>Notları</span></a>
+    <nav class="menu">
+      <a href="index.html">Giriş</a>
+      <a href="kavramlar.html" class="active">Kavramlar</a>
+      <a href="akis.html">İş Akışı</a>
+      <div class="dropdown">
+        <a href="yapay-zeka.html" class="dropdown-btn">Yapay Zeka &amp; ML ▾</a>
+        <div class="dropdown-menu">
+          <a href="yapay-zeka.html#diller">Gerekli Programlama Dilleri<span>Python, SQL, R ve C++ rehberi</span></a>
+          <a href="yapay-zeka.html#alanlar">Makine Öğrenmesi Alanları<span>Denetimli, denetimsiz ve derin öğrenme</span></a>
+        </div>
+      </div>
+      <a href="ozet.html">Özet</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="wrap">
+        <span class="pill">Bölüm 01</span>
+        <h1>Veri Analitiği Temel Kavramları</h1>
+        <p>Analiz ve modelleme süreçlerine başlamadan önce hakim olunması gereken yapı taşları.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="wrap">
+        <div class="grid">
+          <article class="box">
+            <span class="tag">Hazırlık</span>
+            <h3>Veri Temizleme</h3>
+            <p>Eksik değerleri, hatalı formatları ve aykırı kayıtları analiz öncesi düzenleme adımıdır.</p>
+            <ul>
+              <li>Eksik (null) hücrelerin doldurulması veya elenmesi</li>
+              <li>Tarih ve sayı birimlerinin standartlaştırılması</li>
+              <li>Tekrarlayan satırların temizlenmesi</li>
+            </ul>
+          </article>
+
+          <article class="box">
+            <span class="tag">Keşif</span>
+            <h3>Keşifsel Analiz (EDA)</h3>
+            <p>Dağılımları, ortalamaları ve değişkenler arası ilişkileri özet tablolarla inceleme aşamasıdır.</p>
+            <ul>
+              <li>Ortalama, medyan ve standart sapma kontrolü</li>
+              <li>Korelasyon ve değişken ilişkilerinin incelenmesi</li>
+              <li>Histogram ve dağılım grafiklerinin yorumlanması</li>
+            </ul>
+          </article>
+
+          <article class="box">
+            <span class="tag">Doğrulama</span>
+            <h3>Model Değerlendirme</h3>
+            <p>Doğruluk, hata payı ve genelleme başarısını ayrı test verisiyle ölçme sürecidir.</p>
+            <ul>
+              <li>Eğitim ve test veri setlerinin ayrılması</li>
+              <li>Aşırı öğrenme (overfitting) kontrolü</li>
+              <li>Hata metriklerinin (RMSE, F1, Accuracy) takibi</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <span>Veri Analitiği &amp; Yapay Zeka Notları</span>
+      <span>HTML5 • CSS3 • JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>
